@@ -1,0 +1,638 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+    --navy: #102B4E;
+    --blue: #2476C8;
+    --light-blue: #EAF4FF;
+    --yellow: #FFC83D;
+    --white: #FFFFFF;
+    --text: #26384D;
+    --muted: #718096;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    color: var(--text);
+    background: var(--white);
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    width: 100%;
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #edf1f5;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 900;
+    color: var(--navy);
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--blue);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.login-link {
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.nav-button {
+    padding: 13px 23px;
+    background: var(--navy);
+    color: var(--white);
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* HERO */
+
+.hero {
+    min-height: calc(100vh - 145px);
+    padding: 65px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 570px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(50px, 6vw, 78px);
+    color: var(--navy);
+    line-height: 1.08;
+    letter-spacing: -4px;
+    font-weight: 900;
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.hero-content > p {
+    max-width: 490px;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 25px 0 32px;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.primary-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    background: var(--yellow);
+    color: var(--navy);
+    padding: 17px 25px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 900;
+    transition: .2s;
+}
+
+.primary-button:hover {
+    transform: translateY(-3px);
+    background: #f5b91f;
+}
+
+.primary-button span {
+    font-size: 19px;
+}
+
+.secondary-button {
+    padding: 16px 20px;
+    border: 1px solid #dce5ee;
+    border-radius: 9px;
+    color: var(--navy);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.hero-note {
+    margin-top: 30px;
+    color: var(--muted);
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.note-icon {
+    background: #e6f6ec;
+    color: #24985b;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+}
+
+/* HERO VISUAL */
+
+.hero-visual {
+    position: relative;
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.visual-circle {
+    position: absolute;
+    border-radius: 50%;
+}
+
+.circle-one {
+    width: 430px;
+    height: 430px;
+    background: #eaf4ff;
+}
+
+.circle-two {
+    width: 340px;
+    height: 340px;
+    border: 2px dashed #b9d9f7;
+}
+
+.ride-card {
+    position: relative;
+    z-index: 2;
+    width: min(390px, 90%);
+    background: var(--white);
+    border-radius: 22px;
+    padding: 25px;
+    box-shadow: 0 25px 70px rgba(16,43,78,.13);
+}
+
+.ride-card-top,
+.ride-card-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.ride-logo {
+    width: 47px;
+    height: 47px;
+    background: var(--navy);
+    color: var(--yellow);
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    font-size: 17px;
+    font-weight: 900;
+}
+
+.ride-status {
+    font-size: 9px;
+    font-weight: 800;
+    color: #26975c;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    background: #26975c;
+    border-radius: 50%;
+}
+
+.ride-illustration {
+    height: 205px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.road-line {
+    position: absolute;
+    width: 75%;
+    height: 4px;
+    background: #c7ddf1;
+    border-radius: 10px;
+}
+
+.location-pin,
+.destination-pin {
+    position: absolute;
+    color: var(--blue);
+    font-size: 21px;
+}
+
+.location-pin {
+    left: 7%;
+}
+
+.destination-pin {
+    right: 7%;
+    color: #e7ad20;
+}
+
+.tricycle {
+    position: relative;
+    font-size: 95px;
+    z-index: 2;
+    animation: rideMove 3s ease-in-out infinite;
+}
+
+@keyframes rideMove {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+.ride-card-bottom {
+    border-top: 1px solid #edf1f5;
+    padding-top: 20px;
+}
+
+.ride-card-bottom strong {
+    font-size: 13px;
+    color: var(--navy);
+}
+
+.ride-card-bottom p {
+    font-size: 10px;
+    color: var(--muted);
+    margin-top: 6px;
+}
+
+.yellow-arrow {
+    width: 37px;
+    height: 37px;
+    background: var(--yellow);
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.floating-label {
+    position: absolute;
+    z-index: 3;
+    background: white;
+    padding: 13px 18px;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(16,43,78,.12);
+    color: var(--navy);
+    font-size: 11px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.label-top {
+    top: 55px;
+    right: 0;
+}
+
+.label-bottom {
+    bottom: 50px;
+    left: 0;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 20px 8%;
+    border-top: 1px solid #edf1f5;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 55px 7%;
+    }
+
+    .hero-content {
+        margin: auto;
+    }
+
+    .hero-content > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-actions,
+    .hero-note {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        min-height: 430px;
+    }
+}
+
+@media (max-width: 500px) {
+    .navbar {
+        height: 70px;
+        padding: 0 5%;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .nav-button {
+        padding: 11px 14px;
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 45px 6%;
+    }
+
+    .hero h1 {
+        font-size: 49px;
+        letter-spacing: -2px;
+    }
+
+    .hero-content > p {
+        font-size: 13px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .primary-button,
+    .secondary-button {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-visual {
+        min-height: 340px;
+    }
+
+    .circle-one {
+        width: 290px;
+        height: 290px;
+    }
+
+    .circle-two {
+        width: 240px;
+        height: 240px;
+    }
+
+    .ride-card {
+        padding: 18px;
+    }
+
+    .ride-illustration {
+        height: 160px;
+    }
+
+    .tricycle {
+        font-size: 75px;
+    }
+
+    .label-top {
+        top: 0;
+        right: 0;
+    }
+
+    .label-bottom {
+        bottom: 0;
+        left: 0;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* =====================================
+   SRJ RIDE - LOGIN AND REGISTRATION
+===================================== */
+
+.auth-page {
+    min-height: 100vh;
+    background: #F2F7FC;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 16px;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 470px;
+}
+
+.auth-logo {
+    display: block;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.auth-card {
+    width: 100%;
+    background: #FFFFFF;
+    border-radius: 20px;
+    padding: 38px;
+    box-shadow: 0 15px 50px rgba(16, 43, 78, 0.08);
+}
+
+.auth-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.auth-heading h1 {
+    color: #102B4E;
+    font-size: 27px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.auth-heading p {
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.form-group {
+    margin-bottom: 19px;
+}
+
+.form-group label {
+    display: block;
+    color: #102B4E;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 49px;
+    padding: 0 14px;
+    border: 1px solid #DCE5EF;
+    border-radius: 9px;
+    background: #FFFFFF;
+    color: #25364A;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    transition: border-color .2s, box-shadow .2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #2476C8;
+    box-shadow: 0 0 0 3px rgba(36, 118, 200, .10);
+}
+
+.form-group input::placeholder {
+    color: #A0AEC0;
+}
+
+.auth-button {
+    width: 100%;
+    height: 51px;
+    border: none;
+    border-radius: 9px;
+    background: #102B4E;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .5px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.auth-button:hover {
+    background: #2476C8;
+    transform: translateY(-1px);
+}
+
+.auth-switch {
+    text-align: center;
+    margin-top: 24px;
+    color: #718096;
+    font-size: 12px;
+}
+
+.auth-switch a {
+    color: #2476C8;
+    font-weight: 800;
+}
+
+.alert {
+    padding: 13px 15px;
+    margin-bottom: 20px;
+    border-radius: 9px;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.alert-error {
+    background: #FFF0F0;
+    border: 1px solid #FFD5D5;
+    color: #B42318;
+}
+
+.alert-success {
+    background: #EAF8EF;
+    border: 1px solid #C6EBD1;
+    color: #207344;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.form-hint {
+    color: #718096;
+    font-size: 11px;
+    line-height: 1.6;
+    margin: -5px 0 18px;
+}
+
+@media (max-width: 500px) {
+    .auth-page {
+        padding: 20px 12px;
+        align-items: flex-start;
+    }
+
+    .auth-container {
+        margin: auto 0;
+    }
+
+    .auth-card {
+        padding: 25px 20px;
+        border-radius: 15px;
+    }
+
+    .auth-heading h1 {
+        font-size: 23px;
+    }
+}
